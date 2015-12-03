@@ -34,3 +34,6 @@ dialog = libdar.user_interaction_callback( x_warning_callback,
 # для подстановку в функциях
 libdar.CastToUser_iteraction(dialog)
 </pre>
+
+**Исключения**
+- RuntimeError as e: В e строка с ошибкой
