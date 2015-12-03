@@ -13,10 +13,9 @@ http://dar.linux.free.fr/doc/api_tutorial.html
 Пример создания диалога.
 <pre>
 def x_warning_callback(a, cnt):
-	cnt.append(a)
+	pass
 
 def x_answer_callback(a, cnt):
-	cnt.append(a)
 	return True
 
 def x_string_callback(a, echo, cnt):
